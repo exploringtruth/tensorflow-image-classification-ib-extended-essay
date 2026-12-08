@@ -22,10 +22,6 @@
 
 <span class="c2"></span>
 
-<span class="c2">Candidate Code: mhr260</span>
-
-<span class="c2"></span>
-
 <span class="c2"></span>
 
 <span class="c2"></span>
